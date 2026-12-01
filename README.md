@@ -4,10 +4,8 @@
 
 ## Features
 - Types your message and presses Enter in whatever window has focus, again and again
-- From 1 to 100 messages a second, for 1 second up to a minute
-- Shows about how many messages it will send before you start
-- A 3 second countdown to click the window you want, then a progress bar while it sends
-- Stop at any moment, Reset puts everything back
+- Sends 1 to 100 messages a second, for up to a minute
+- Counts down 3 seconds so you can click the right window, then shows its progress
 
 ## Quick start
 1. Download the exe from the [latest release](https://github.com/poolfullofmilk/SpamBot/releases/latest)
