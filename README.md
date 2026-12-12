@@ -1,6 +1,8 @@
 # SpamBot
 
-![SpamBot](screenshot.png)
+| Idle | Sending |
+|---|---|
+| ![Idle](Screenshots/Idle.png) | ![Sending](Screenshots/Sending.png) |
 
 ## Features
 - Types your message and presses Enter in whatever window has focus, again and again
